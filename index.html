@@ -206,19 +206,45 @@
           </div>
         </div>
 
-        <form class="contact-form reveal" id="contact-form">
+        <form class="contact-form reveal" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="074e6fe4-b708-43d6-94a0-684dab5474ab">
+          <input type="hidden" name="subject" value="Neue Website-Anfrage – TS Qualitätssicherung">
+          <input type="hidden" name="from_name" value="TS Qualitätssicherung Website">
+          <input type="checkbox" name="botcheck" class="hidden-botcheck" tabindex="-1" autocomplete="off">
+
           <div class="form-row">
-            <label>Name / Firma<input type="text" name="name" id="contact-name" autocomplete="name" required></label>
-            <label>Telefon<input type="tel" name="phone" id="contact-phone" autocomplete="tel"></label>
+            <label>
+              Name / Firma
+              <input type="text" name="name" id="contact-name" autocomplete="name" required>
+            </label>
+            <label>
+              Telefon
+              <input type="tel" name="telefon" id="contact-phone" autocomplete="tel">
+            </label>
           </div>
-          <label>E-Mail<input type="email" name="email" id="contact-email" autocomplete="email" required></label>
-          <label>Wobei können wir helfen?
-            <select name="service" id="contact-service">
-              <option>Qualitätskontrolle</option><option>Montage</option><option>Nacharbeit</option>
-              <option>Sortierung / Verpackung</option><option>Kapazitätsunterstützung</option><option>Sonstiges</option>
+
+          <label>
+            E-Mail
+            <input type="email" name="email" id="contact-email" autocomplete="email" required>
+          </label>
+
+          <label>
+            Wobei können wir helfen?
+            <select name="leistung" id="contact-service">
+              <option>Qualitätskontrolle</option>
+              <option>Montage</option>
+              <option>Nacharbeit</option>
+              <option>Sortierung / Verpackung</option>
+              <option>Kapazitätsunterstützung</option>
+              <option>Sonstiges</option>
             </select>
           </label>
-          <label>Nachricht<textarea name="message" id="contact-message" rows="6" required></textarea></label>
+
+          <label>
+            Nachricht
+            <textarea name="message" id="contact-message" rows="6" required></textarea>
+          </label>
+
           <button class="button button-primary full-width" id="contact-submit" type="submit">Nachricht senden</button>
           <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
           <small>Ihre Nachricht wird direkt über unser Kontaktformular versendet.</small>
@@ -246,7 +272,6 @@
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

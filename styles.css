@@ -29,3 +29,5 @@
 .form-status.success{color:#2f7226;background:#edf8e8;border:1px solid #cde8bf;padding:12px 14px;border-radius:9px}
 .form-status.error{color:#8a2d2d;background:#fff0f0;border:1px solid #efcaca;padding:12px 14px;border-radius:9px}
 #contact-submit:disabled{opacity:.65;cursor:not-allowed;transform:none}
+
+.hidden-botcheck{position:absolute!important;left:-9999px!important;opacity:0!important;pointer-events:none!important}
